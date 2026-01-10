@@ -83,20 +83,8 @@
       >
         <!-- Logo Simulation -->
         <a href="#" class="flex items-center gap-2 group">
-          <div
-            class="bg-lapa-blue text-white w-10 h-10 flex items-center justify-center rounded font-heading font-bold text-xl group-hover:bg-lapa-gold transition-colors"
-          >
-            L
-          </div>
-          <div class="flex flex-col">
-            <span
-              class="font-heading font-bold text-lapa-blue text-lg leading-tight uppercase tracking-wide"
-              >Lapa Hostel</span
-            >
-            <span
-              class="text-xs text-lapa-gold font-bold tracking-[0.2em] uppercase"
-              >Empresas</span
-            >
+          <div class="w-[180px]">
+            <img src="assets/Empresas.svg" alt="" />
           </div>
         </a>
 
@@ -250,26 +238,24 @@
     </section>
 
     <!-- GALLERY SECTION -->
-    <section id="galeria" class="py-20 bg-white">
+    <!-- s1 -->
+    <section id="galeria" class="py-4 bg-white">
       <div class="container mx-auto px-6">
-        <div class="flex justify-between items-end mb-12">
+        <div class="flex justify-between items-end mb-4">
           <div>
             <h2 class="font-heading text-3xl font-bold text-lapa-blue mb-2">
-              Nossa Estrutura
+              Áreas comuns
             </h2>
-            <p class="text-slate-500">
-              Pronto para receber sua equipe com conforto e praticidade.
-            </p>
           </div>
           <div class="flex gap-2">
             <button
-              onclick="scrollGallery('left')"
+              onclick="scrollGallery1('left')"
               class="w-10 h-10 border border-slate-200 rounded-full flex items-center justify-center hover:bg-lapa-blue hover:text-white transition-colors"
             >
               <i class="fa-solid fa-chevron-left"></i>
             </button>
             <button
-              onclick="scrollGallery('right')"
+              onclick="scrollGallery1('right')"
               class="w-10 h-10 border border-slate-200 rounded-full flex items-center justify-center hover:bg-lapa-blue hover:text-white transition-colors"
             >
               <i class="fa-solid fa-chevron-right"></i>
@@ -279,7 +265,7 @@
 
         <!-- Carousel Container -->
         <div
-          id="gallery-container"
+          id="gallery-container-1"
           class="flex gap-6 overflow-x-auto no-scrollbar snap-x snap-mandatory pb-8"
         >
           <!-- Item 1 -->
@@ -287,20 +273,13 @@
             class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
           >
             <img
-              src="https://images.unsplash.com/photo-1555854877-bab0e564b8d5?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+              src="assets/area1.jpeg"
               class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
               alt="Quarto Coletivo"
             />
             <div
               class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
-            >
-              <h3 class="text-white font-heading font-bold">
-                Acomodações Coletivas
-              </h3>
-              <p class="text-slate-300 text-sm">
-                Espaço otimizado para equipes
-              </p>
-            </div>
+            ></div>
           </div>
 
           <!-- Item 2 -->
@@ -308,54 +287,317 @@
             class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
           >
             <img
-              src="https://images.unsplash.com/photo-1497366216548-37526070297c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+              src="assets/area2.jpeg"
               class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-              alt="Área de Trabalho"
+              alt="Quarto Coletivo"
             />
             <div
               class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
-            >
-              <h3 class="text-white font-heading font-bold">
-                Área de Trabalho
-              </h3>
-              <p class="text-slate-300 text-sm">Wi-fi de alta velocidade</p>
-            </div>
+            ></div>
           </div>
 
-          <!-- Item 3 -->
           <div
             class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
           >
             <img
-              src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+              src="assets/area3.jpeg"
               class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-              alt="Fachada Lapa"
+              alt="Quarto Coletivo"
             />
             <div
               class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
-            >
-              <h3 class="text-white font-heading font-bold">
-                Localização Histórica
-              </h3>
-              <p class="text-slate-300 text-sm">No coração da Lapa-PR</p>
-            </div>
+            ></div>
           </div>
 
-          <!-- Item 4 -->
           <div
             class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
           >
             <img
-              src="https://images.unsplash.com/photo-1596203928120-e4b787590d64?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80"
+              src="assets/area4.jpeg"
               class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-              alt="Área de Convivência"
+              alt="Quarto Coletivo"
             />
             <div
               class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
+            ></div>
+          </div>
+
+          <div
+            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
+          >
+            <img
+              src="assets/area5.jpeg"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              alt="Quarto Coletivo"
+            />
+            <div
+              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
+            ></div>
+          </div>
+
+          <div
+            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
+          >
+            <img
+              src="assets/area6.jpeg"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              alt="Quarto Coletivo"
+            />
+            <div
+              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
+            ></div>
+          </div>
+
+          <div
+            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
+          >
+            <img
+              src="assets/area7.jpeg"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              alt="Quarto Coletivo"
+            />
+            <div
+              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
+            ></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- s2 -->
+    <section id="galeria" class="py-4 bg-white">
+      <div class="container mx-auto px-6">
+        <div class="flex justify-between items-end mb-4">
+          <div>
+            <h2 class="font-heading text-3xl font-bold text-lapa-blue mb-2">
+              Quartos
+            </h2>
+          </div>
+          <div class="flex gap-2">
+            <button
+              onclick="scrollGallery2('left')"
+              class="w-10 h-10 border border-slate-200 rounded-full flex items-center justify-center hover:bg-lapa-blue hover:text-white transition-colors"
             >
-              <h3 class="text-white font-heading font-bold">Convivência</h3>
-              <p class="text-slate-300 text-sm">Ambiente seguro e integrado</p>
-            </div>
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <button
+              onclick="scrollGallery2('right')"
+              class="w-10 h-10 border border-slate-200 rounded-full flex items-center justify-center hover:bg-lapa-blue hover:text-white transition-colors"
+            >
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Carousel Container -->
+        <div
+          id="gallery-container-2"
+          class="flex gap-6 overflow-x-auto no-scrollbar snap-x snap-mandatory pb-8"
+        >
+          <!-- Item 1 -->
+          <div
+            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
+          >
+            <img
+              src="assets/q1.jpeg"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              alt="Quarto Coletivo"
+            />
+            <div
+              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
+            ></div>
+          </div>
+
+          <!-- Item 2 -->
+          <div
+            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
+          >
+            <img
+              src="assets/q2.jpeg"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              alt="Quarto Coletivo"
+            />
+            <div
+              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
+            ></div>
+          </div>
+
+          <div
+            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
+          >
+            <img
+              src="assets/q4.jpeg"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              alt="Quarto Coletivo"
+            />
+            <div
+              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
+            ></div>
+          </div>
+
+          <div
+            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
+          >
+            <img
+              src="assets/q5.jpeg"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              alt="Quarto Coletivo"
+            />
+            <div
+              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
+            ></div>
+          </div>
+
+          <div
+            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
+          >
+            <img
+              src="assets/q6.jpeg"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              alt="Quarto Coletivo"
+            />
+            <div
+              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
+            ></div>
+          </div>
+
+          <div
+            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
+          >
+            <img
+              src="assets/q7.jpeg"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              alt="Quarto Coletivo"
+            />
+            <div
+              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
+            ></div>
+          </div>
+
+          <div
+            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
+          >
+            <img
+              src="assets/q8.jpeg"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              alt="Quarto Coletivo"
+            />
+            <div
+              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
+            ></div>
+          </div>
+
+          <div
+            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
+          >
+            <img
+              src="assets/q9.jpeg"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              alt="Quarto Coletivo"
+            />
+            <div
+              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
+            ></div>
+          </div>
+
+          <div
+            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
+          >
+            <img
+              src="assets/q10.jpeg"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              alt="Quarto Coletivo"
+            />
+            <div
+              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
+            ></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- s3  -->
+    <section id="galeria" class="py-4 bg-white">
+      <div class="container mx-auto px-6">
+        <div class="flex justify-between items-end mb-4">
+          <div>
+            <h2 class="font-heading text-3xl font-bold text-lapa-blue mb-2">
+              Banheiros
+            </h2>
+          </div>
+          <div class="flex gap-2">
+            <button
+              onclick="scrollGallery3('left')"
+              class="w-10 h-10 border border-slate-200 rounded-full flex items-center justify-center hover:bg-lapa-blue hover:text-white transition-colors"
+            >
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <button
+              onclick="scrollGallery3('right')"
+              class="w-10 h-10 border border-slate-200 rounded-full flex items-center justify-center hover:bg-lapa-blue hover:text-white transition-colors"
+            >
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Carousel Container -->
+        <div
+          id="gallery-container-3"
+          class="flex gap-6 overflow-x-auto no-scrollbar snap-x snap-mandatory pb-8"
+        >
+          <!-- Item 1 -->
+          <div
+            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
+          >
+            <img
+              src="assets/b1.jpeg"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              alt="Quarto Coletivo"
+            />
+            <div
+              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
+            ></div>
+          </div>
+
+          <!-- Item 2 -->
+          <div
+            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
+          >
+            <img
+              src="assets/b2.jpeg"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              alt="Quarto Coletivo"
+            />
+            <div
+              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
+            ></div>
+          </div>
+
+          <div
+            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
+          >
+            <img
+              src="assets/b3.jpeg"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              alt="Quarto Coletivo"
+            />
+            <div
+              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
+            ></div>
+          </div>
+
+          <div
+            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
+          >
+            <img
+              src="assets/b4.jpeg"
+              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+              alt="Quarto Coletivo"
+            />
+            <div
+              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
+            ></div>
           </div>
         </div>
       </div>
@@ -456,14 +698,15 @@
             <p class="text-sm">Soluções em hospedagem corporativa.</p>
           </div>
           <div class="flex gap-6">
-            <a href="#" class="hover:text-lapa-gold transition-colors"
+            <a
+              href="https://www.instagram.com/lapahostel/"
+              class="hover:text-lapa-gold transition-colors"
               ><i class="fa-brands fa-instagram text-xl"></i
             ></a>
-            <a href="#" class="hover:text-lapa-gold transition-colors"
+            <a
+              href="https://w.app/lapahostelempresas"
+              class="hover:text-lapa-gold transition-colors"
               ><i class="fa-brands fa-whatsapp text-xl"></i
-            ></a>
-            <a href="#" class="hover:text-lapa-gold transition-colors"
-              ><i class="fa-regular fa-envelope text-xl"></i
             ></a>
           </div>
         </div>
@@ -510,8 +753,38 @@
       }
 
       // Gallery Scroll Logic
-      function scrollGallery(direction) {
-        const container = document.getElementById("gallery-container");
+      function scrollGallery1(direction) {
+        const container = document.getElementById("gallery-container-1");
+        const scrollAmount = 300;
+        if (direction === "left") {
+          container.scrollBy({ left: -scrollAmount, behavior: "smooth" });
+        } else {
+          container.scrollBy({ left: scrollAmount, behavior: "smooth" });
+        }
+      }
+
+      function scrollGallery2(direction) {
+        const container = document.getElementById("gallery-container-2");
+        const scrollAmount = 300;
+        if (direction === "left") {
+          container.scrollBy({ left: -scrollAmount, behavior: "smooth" });
+        } else {
+          container.scrollBy({ left: scrollAmount, behavior: "smooth" });
+        }
+      }
+
+      function scrollGallery3(direction) {
+        const container = document.getElementById("gallery-container-3");
+        const scrollAmount = 300;
+        if (direction === "left") {
+          container.scrollBy({ left: -scrollAmount, behavior: "smooth" });
+        } else {
+          container.scrollBy({ left: scrollAmount, behavior: "smooth" });
+        }
+      }
+
+      function scrollGallery4(direction) {
+        const container = document.getElementById("gallery-container-4");
         const scrollAmount = 300;
         if (direction === "left") {
           container.scrollBy({ left: -scrollAmount, behavior: "smooth" });
