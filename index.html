@@ -3,20 +3,129 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Lapa Hostel Empresas | Hospedagem Corporativa na Lapa-PR</title>
+
+    <!-- Google Tag Manager -->
+    <script>
+      (function (w, d, s, l, i) {
+        w[l] = w[l] || [];
+        w[l].push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+        var f = d.getElementsByTagName(s)[0],
+          j = d.createElement(s),
+          dl = l != "dataLayer" ? "&l=" + l : "";
+        j.async = true;
+        j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
+        f.parentNode.insertBefore(j, f);
+      })(window, document, "script", "dataLayer", "GTM-NJPKWPZN");
+    </script>
+    <!-- End Google Tag Manager -->
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-SRG5K2E33C"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-SRG5K2E33C');
+
+      /* ==========================================================================
+         GOOGLE ADS — Rastreamento de conversão
+         --------------------------------------------------------------------------
+         PENDÊNCIA DO CLIENTE: preencher com os dados da conta do Google Ads.
+         1) ADS_CONVERSION_ID   = ID de conversão da conta, no formato "AW-XXXXXXXXX".
+         2) ADS_CONVERSION_LABEL = rótulo (label) da ação de conversão "Lead (WhatsApp)".
+            (Ambos aparecem em Google Ads > Metas > Conversões > sua ação > "Configurar tag".)
+         Enquanto estiverem vazios, nada é enviado ao Ads (o site continua funcionando).
+         Ao preencher, as conversões de formulário/chat/WhatsApp passam a ser contadas.
+         ========================================================================== */
+      window.ADS_CONVERSION_ID = ""; /* ex.: "AW-123456789" */
+      window.ADS_CONVERSION_LABEL = ""; /* ex.: "abCdEfGhIjKl" */
+
+      if (window.ADS_CONVERSION_ID) {
+        gtag('config', window.ADS_CONVERSION_ID);
+      }
+
+      /* Dispara a conversão do Google Ads (chamado nos pontos de lead da página). */
+      function adsConversion() {
+        if (window.gtag && window.ADS_CONVERSION_ID && window.ADS_CONVERSION_LABEL) {
+          gtag('event', 'conversion', {
+            send_to: window.ADS_CONVERSION_ID + '/' + window.ADS_CONVERSION_LABEL
+          });
+        }
+      }
+      window.adsConversion = adsConversion;
+    </script>
+
+    <title>Hospedagem na Lapa-PR | Hostel para Empresas e Equipes — Lapa Hostel</title>
     <meta
       name="description"
-      content="Hospedagem especializada para empresas e grandes equipes na Lapa, Paraná. Atendimento automatizado e gestão corporativa."
+      content="Hospedagem na Lapa, Paraná: hostel para empresas e grandes equipes, uma alternativa ao hotel para estadias e times de trabalho. Contratos flexíveis (diária a anual), quartos e estrutura completa perto dos polos industriais. Fale no WhatsApp."
     />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Lapa Hostel Empresas" />
+    <meta name="theme-color" content="#1e293b" />
+
+    <!-- Canonical (AJUSTAR para o domínio real) -->
+    <link rel="canonical" href="https://lapahostelempresas.com.br/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Lapa Hostel Empresas" />
+    <meta
+      property="og:title"
+      content="Hospedagem na Lapa-PR | Hostel para Empresas e Equipes — Lapa Hostel"
+    />
+    <meta
+      property="og:description"
+      content="Hospedagem na Lapa, Paraná: hostel para equipes e uma alternativa ao hotel para estadias. Contratos flexíveis, quartos e estrutura completa. Fale no WhatsApp."
+    />
+    <meta property="og:url" content="https://lapahostelempresas.com.br/" />
+    <meta
+      property="og:image"
+      content="https://lapahostelempresas.com.br/assets/banner.jpg"
+    />
+    <meta property="og:locale" content="pt_BR" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Hospedagem na Lapa-PR | Hostel para Empresas e Equipes — Lapa Hostel"
+    />
+    <meta
+      name="twitter:description"
+      content="Hospedagem na Lapa, Paraná: hostel para equipes e alternativa ao hotel para estadias. Contratos flexíveis e estrutura completa."
+    />
+    <meta
+      name="twitter:image"
+      content="https://lapahostelempresas.com.br/assets/banner.jpg"
+    />
+
+    <!-- Favicon -->
+    <link rel="icon" href="assets/Empresas.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="assets/Empresas.svg" />
+
+    <!-- Preconnect / Preload (performance) -->
+    <link rel="preconnect" href="https://cdn.tailwindcss.com" />
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+    <link rel="preload" as="image" href="assets/banner.jpg" fetchpriority="high" />
 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
 
-    <!-- Font Awesome for Icons -->
+    <!-- Font Awesome for Icons (carregamento não bloqueante) -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      media="print"
+      onload="this.media='all'"
     />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+      />
+    </noscript>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -69,10 +178,124 @@
         );
       }
     </style>
+
+    <!-- Structured Data: LodgingBusiness -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": ["LodgingBusiness", "Hostel"],
+        "name": "Lapa Hostel Empresas",
+        "description": "Hostel e hospedagem na Lapa, Paraná (PR) para empresas e grandes equipes: uma alternativa ao hotel para estadias e times de trabalho, com contratos flexíveis, quartos e estrutura completa.",
+        "url": "https://lapahostelempresas.com.br/",
+        "image": "https://lapahostelempresas.com.br/assets/banner.jpg",
+        "telephone": "+5541987933114",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "R. Dr. Eduardo Santos Lima, 555 - Centro",
+          "addressLocality": "Lapa",
+          "addressRegion": "PR",
+          "postalCode": "83750-000",
+          "addressCountry": "BR"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": -25.771,
+          "longitude": -49.7156
+        },
+        "amenityFeature": [
+          { "@type": "LocationFeatureSpecification", "name": "Wi-Fi", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Cozinha compartilhada", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Áreas comuns", "value": true },
+          { "@type": "LocationFeatureSpecification", "name": "Quartos para equipes", "value": true }
+        ],
+        "sameAs": [
+          "https://www.instagram.com/lapahostel/",
+          "https://wa.me/5541987933114"
+        ]
+      }
+    </script>
+
+    <!-- Structured Data: FAQPage -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Vocês são um hotel na Lapa-PR?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Somos um hostel e hospedagem na Lapa, Paraná. Para empresas, equipes e estadias funcionamos como uma alternativa ao hotel, com quartos, áreas comuns e contratos flexíveis (da diária ao anual)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Qual a diferença entre o hostel e um hotel na Lapa?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Como hostel, oferecemos quartos e áreas comuns compartilhadas com ótimo custo-benefício e contratos flexíveis por diária, quinzena, mês ou ano — ideal para equipes e estadias mais longas, sem a rigidez de tarifas de um hotel."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Onde ficar na Lapa-PR? Aceitam hóspedes individuais?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. Além de empresas e equipes, recebemos também hóspedes individuais que buscam onde ficar na Lapa. Ficamos no centro histórico, com fácil acesso a serviços e aos polos industriais da região."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Vocês atendem empresas com contrato e nota fiscal?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. Somos especializados em público corporativo e trabalhamos com contratos flexíveis para empresas, de diárias a contratos anuais."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Qual a capacidade para equipes grandes?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Temos estrutura para receber grandes equipes, com quartos e áreas comuns preparados para acomodar times de trabalho na Lapa-PR."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como funcionam os contratos mensais?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oferecemos contratos por diária, quinzena, mês ou ano, ajustados à duração do projeto da sua equipe."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "A localização é próxima dos polos industriais?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sim. Ficamos no centro histórico da Lapa, com acesso rápido aos polos industriais da região e a serviços essenciais."
+            }
+          }
+        ]
+      }
+    </script>
   </head>
   <body
     class="bg-lapa-light text-slate-700 antialiased selection:bg-lapa-gold selection:text-white"
   >
+    <!-- Google Tag Manager (noscript) -->
+    <noscript
+      ><iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-NJPKWPZN"
+        height="0"
+        width="0"
+        style="display: none; visibility: hidden"
+      ></iframe
+    ></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
     <!-- HEADER -->
     <header
       class="fixed w-full z-50 bg-white/95 backdrop-blur-sm shadow-sm transition-all duration-300"
@@ -84,7 +307,12 @@
         <!-- Logo Simulation -->
         <a href="#" class="flex items-center gap-2 group">
           <div class="w-[180px]">
-            <img src="assets/Empresas.svg" alt="" />
+            <img
+              src="assets/Empresas.svg"
+              alt="Lapa Hostel Empresas"
+              width="180"
+              height="48"
+            />
           </div>
         </a>
 
@@ -96,7 +324,7 @@
             >Início</a
           >
           <a
-            href="#sobre"
+            href="#galeria"
             class="text-sm font-semibold text-slate-600 hover:text-lapa-gold transition-colors"
             >Acomodações</a
           >
@@ -129,7 +357,7 @@
       >
         <div class="flex flex-col gap-4">
           <a href="#hero" class="text-slate-600 font-semibold">Início</a>
-          <a href="#sobre" class="text-slate-600 font-semibold">Acomodações</a>
+          <a href="#galeria" class="text-slate-600 font-semibold">Acomodações</a>
           <a href="#localizacao" class="text-slate-600 font-semibold"
             >Localização</a
           >
@@ -149,7 +377,11 @@
       <div class="absolute inset-0 z-0">
         <img
           src="assets/banner.jpg"
-          alt="Fachada Hostel Lapa"
+          alt="Fachada do Lapa Hostel Empresas no centro histórico da Lapa, Paraná (PR)"
+          width="1920"
+          height="1080"
+          fetchpriority="high"
+          decoding="async"
           class="w-full h-full object-cover"
         />
         <div class="hero-overlay absolute inset-0"></div>
@@ -237,15 +469,80 @@
       </div>
     </section>
 
+    <!-- HOSPEDAGEM NA LAPA (conteúdo/SEO: intenção de busca + posicionamento) -->
+    <section id="hospedagem-lapa" class="py-16 bg-lapa-light">
+      <div class="container mx-auto px-6">
+        <div class="max-w-3xl mx-auto">
+          <span class="text-lapa-gold font-bold uppercase tracking-wider text-xs"
+            >Hospedagem na Lapa (PR)</span
+          >
+          <h2
+            class="font-heading text-3xl md:text-4xl font-bold text-lapa-blue mt-2 mb-5 leading-tight"
+          >
+            Hospedagem na Lapa-PR: hostel para empresas — e alternativa ao hotel
+            para equipes e estadias
+          </h2>
+          <div class="space-y-4 text-slate-600 leading-relaxed">
+            <p>
+              Procurando um <strong>hotel na Lapa, no Paraná</strong>? O
+              <strong>Lapa Hostel</strong> é uma alternativa prática e econômica
+              para quem precisa de <strong>hospedagem na Lapa (PR)</strong>. Somos
+              um <strong>hostel</strong> especializado em receber
+              <strong>empresas e grandes equipes</strong>, com quartos, áreas
+              comuns e <strong>contratos flexíveis</strong> — da diária ao anual.
+            </p>
+            <p>
+              Diferente da tarifa fixa de um hotel, aqui você encontra
+              <strong>hospedagem para funcionários, equipes de obra e times de
+              trabalho</strong> com ótimo custo-benefício, seja para uma
+              <strong>estadia curta</strong> ou para
+              <strong>contratos mensais</strong>. Também recebemos
+              <strong>hóspedes individuais</strong> que buscam
+              <strong>onde ficar na Lapa</strong> com conforto e bom preço.
+            </p>
+            <p>
+              Ficamos no <strong>centro histórico da Lapa</strong>, com acesso
+              rápido aos <strong>polos industriais</strong> da região e a
+              serviços essenciais. Se você compara opções de
+              <strong>hotel, pousada, alojamento ou hostel na Lapa-PR</strong>,
+              fale com a gente e receba os valores na hora pelo WhatsApp.
+            </p>
+          </div>
+          <div class="mt-8 flex flex-col sm:flex-row gap-4">
+            <a
+              href="#proposta"
+              class="bg-lapa-gold hover:bg-amber-700 text-white font-bold py-3 px-7 rounded-lg transition-all shadow-lg inline-flex items-center justify-center gap-2"
+            >
+              <i class="fa-brands fa-whatsapp text-lg"></i> Ver valores no WhatsApp
+            </a>
+            <button
+              onclick="toggleChat()"
+              class="border border-slate-300 hover:border-lapa-gold hover:text-lapa-gold text-slate-600 font-semibold py-3 px-7 rounded-lg transition-all inline-flex items-center justify-center gap-2"
+            >
+              <i class="fa-solid fa-robot"></i> Tirar dúvidas com a Joelise
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- GALLERY SECTION -->
     <!-- s1 -->
-    <section id="galeria" class="py-4 bg-white">
+    <section id="galeria" class="py-10 bg-white">
       <div class="container mx-auto px-6">
-        <div class="flex justify-between items-end mb-4">
-          <div>
-            <h2 class="font-heading text-3xl font-bold text-lapa-blue mb-2">
+        <div class="flex justify-between items-end mb-6 gap-4">
+          <div class="max-w-lg">
+            <span
+              class="text-lapa-gold font-bold uppercase tracking-wider text-xs"
+              >Estrutura</span
+            >
+            <h2 class="font-heading text-3xl font-bold text-lapa-blue mt-1 mb-2">
               Áreas comuns
             </h2>
+            <p class="text-slate-600 text-sm">
+              Espaços pensados para a equipe descansar, se reunir e conviver com
+              conforto.
+            </p>
           </div>
           <div class="flex gap-2">
             <button
@@ -268,110 +565,82 @@
           id="gallery-container-1"
           class="flex gap-6 overflow-x-auto no-scrollbar snap-x snap-mandatory pb-8"
         >
-          <!-- Item 1 -->
-          <div
-            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
-          >
-            <img
-              src="assets/area1.jpeg"
-              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-              alt="Quarto Coletivo"
-            />
-            <div
-              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
-            ></div>
+          <div class="min-w-[85%] md:min-w-[420px] h-[340px] rounded-2xl overflow-hidden snap-center relative group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-300">
+            <img src="assets/area1.jpeg" width="420" height="340" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" alt="Área comum do Lapa Hostel Empresas na Lapa-PR" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-5">
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-lapa-gold mb-1"><i class="fa-solid fa-couch"></i> Áreas comuns</span>
+              <p class="text-white font-heading font-semibold leading-snug">Ambiente de convivência para a equipe</p>
+            </div>
           </div>
-
-          <!-- Item 2 -->
-          <div
-            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
-          >
-            <img
-              src="assets/area2.jpeg"
-              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-              alt="Quarto Coletivo"
-            />
-            <div
-              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
-            ></div>
+          <div class="min-w-[85%] md:min-w-[420px] h-[340px] rounded-2xl overflow-hidden snap-center relative group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-300">
+            <img src="assets/area2.jpeg" width="420" height="340" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" alt="Espaço de convivência para equipes no hostel corporativo da Lapa" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-5">
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-lapa-gold mb-1"><i class="fa-solid fa-couch"></i> Áreas comuns</span>
+              <p class="text-white font-heading font-semibold leading-snug">Espaço para relaxar e socializar</p>
+            </div>
           </div>
-
-          <div
-            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
-          >
-            <img
-              src="assets/area3.jpeg"
-              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-              alt="Quarto Coletivo"
-            />
-            <div
-              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
-            ></div>
+          <div class="min-w-[85%] md:min-w-[420px] h-[340px] rounded-2xl overflow-hidden snap-center relative group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-300">
+            <img src="assets/area3.jpeg" width="420" height="340" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" alt="Área comum equipada do Lapa Hostel Empresas" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-5">
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-lapa-gold mb-1"><i class="fa-solid fa-couch"></i> Áreas comuns</span>
+              <p class="text-white font-heading font-semibold leading-snug">Área ampla e acolhedora</p>
+            </div>
           </div>
-
-          <div
-            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
-          >
-            <img
-              src="assets/area4.jpeg"
-              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-              alt="Quarto Coletivo"
-            />
-            <div
-              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
-            ></div>
+          <div class="min-w-[85%] md:min-w-[420px] h-[340px] rounded-2xl overflow-hidden snap-center relative group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-300">
+            <img src="assets/area4.jpeg" width="420" height="340" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" alt="Ambiente de descanso para times de trabalho na Lapa-PR" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-5">
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-lapa-gold mb-1"><i class="fa-solid fa-couch"></i> Áreas comuns</span>
+              <p class="text-white font-heading font-semibold leading-snug">Lugar para descanso entre as jornadas</p>
+            </div>
           </div>
-
-          <div
-            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
-          >
-            <img
-              src="assets/area5.jpeg"
-              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-              alt="Quarto Coletivo"
-            />
-            <div
-              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
-            ></div>
+          <div class="min-w-[85%] md:min-w-[420px] h-[340px] rounded-2xl overflow-hidden snap-center relative group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-300">
+            <img src="assets/area5.jpeg" width="420" height="340" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" alt="Área comum do hostel para empresas na Lapa" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-5">
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-lapa-gold mb-1"><i class="fa-solid fa-couch"></i> Áreas comuns</span>
+              <p class="text-white font-heading font-semibold leading-snug">Conforto para o time fora do trabalho</p>
+            </div>
           </div>
-
-          <div
-            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
-          >
-            <img
-              src="assets/area6.jpeg"
-              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-              alt="Quarto Coletivo"
-            />
-            <div
-              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
-            ></div>
+          <div class="min-w-[85%] md:min-w-[420px] h-[340px] rounded-2xl overflow-hidden snap-center relative group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-300">
+            <img src="assets/area6.jpeg" width="420" height="340" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" alt="Espaço compartilhado do Lapa Hostel Empresas" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-5">
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-lapa-gold mb-1"><i class="fa-solid fa-couch"></i> Áreas comuns</span>
+              <p class="text-white font-heading font-semibold leading-snug">Espaço compartilhado e bem cuidado</p>
+            </div>
           </div>
-
-          <div
-            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
-          >
-            <img
-              src="assets/area7.jpeg"
-              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-              alt="Quarto Coletivo"
-            />
-            <div
-              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
-            ></div>
+          <div class="min-w-[85%] md:min-w-[420px] h-[340px] rounded-2xl overflow-hidden snap-center relative group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-300">
+            <img src="assets/area7.jpeg" width="420" height="340" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" alt="Área de convivência para grandes equipes na Lapa-PR" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-5">
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-lapa-gold mb-1"><i class="fa-solid fa-couch"></i> Áreas comuns</span>
+              <p class="text-white font-heading font-semibold leading-snug">Convivência pensada para grandes equipes</p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- s2 -->
-    <section id="galeria" class="py-4 bg-white">
+    <section id="quartos" class="py-10 bg-white">
       <div class="container mx-auto px-6">
-        <div class="flex justify-between items-end mb-4">
-          <div>
-            <h2 class="font-heading text-3xl font-bold text-lapa-blue mb-2">
+        <div class="flex justify-between items-end mb-6 gap-4">
+          <div class="max-w-lg">
+            <span
+              class="text-lapa-gold font-bold uppercase tracking-wider text-xs"
+              >Acomodações</span
+            >
+            <h2 class="font-heading text-3xl font-bold text-lapa-blue mt-1 mb-2">
               Quartos
             </h2>
+            <p class="text-slate-600 text-sm">
+              Quartos preparados para acomodar times de trabalho com
+              tranquilidade e uma boa noite de sono.
+            </p>
           </div>
           <div class="flex gap-2">
             <button
@@ -394,136 +663,97 @@
           id="gallery-container-2"
           class="flex gap-6 overflow-x-auto no-scrollbar snap-x snap-mandatory pb-8"
         >
-          <!-- Item 1 -->
-          <div
-            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
-          >
-            <img
-              src="assets/q1.jpeg"
-              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-              alt="Quarto Coletivo"
-            />
-            <div
-              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
-            ></div>
+          <div class="min-w-[85%] md:min-w-[420px] h-[340px] rounded-2xl overflow-hidden snap-center relative group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-300">
+            <img src="assets/q1.jpeg" width="420" height="340" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" alt="Quarto para equipes no Lapa Hostel Empresas na Lapa-PR" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-5">
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-lapa-gold mb-1"><i class="fa-solid fa-bed"></i> Quartos</span>
+              <p class="text-white font-heading font-semibold leading-snug">Camas confortáveis para a equipe</p>
+            </div>
           </div>
-
-          <!-- Item 2 -->
-          <div
-            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
-          >
-            <img
-              src="assets/q2.jpeg"
-              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-              alt="Quarto Coletivo"
-            />
-            <div
-              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
-            ></div>
+          <div class="min-w-[85%] md:min-w-[420px] h-[340px] rounded-2xl overflow-hidden snap-center relative group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-300">
+            <img src="assets/q2.jpeg" width="420" height="340" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" alt="Acomodação corporativa com camas para funcionários na Lapa" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-5">
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-lapa-gold mb-1"><i class="fa-solid fa-bed"></i> Quartos</span>
+              <p class="text-white font-heading font-semibold leading-snug">Descanso garantido após o trabalho</p>
+            </div>
           </div>
-
-          <div
-            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
-          >
-            <img
-              src="assets/q4.jpeg"
-              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-              alt="Quarto Coletivo"
-            />
-            <div
-              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
-            ></div>
+          <div class="min-w-[85%] md:min-w-[420px] h-[340px] rounded-2xl overflow-hidden snap-center relative group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-300">
+            <img src="assets/q4.jpeg" width="420" height="340" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" alt="Quarto do hostel corporativo para times de trabalho na Lapa-PR" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-5">
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-lapa-gold mb-1"><i class="fa-solid fa-bed"></i> Quartos</span>
+              <p class="text-white font-heading font-semibold leading-snug">Quartos preparados para times</p>
+            </div>
           </div>
-
-          <div
-            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
-          >
-            <img
-              src="assets/q5.jpeg"
-              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-              alt="Quarto Coletivo"
-            />
-            <div
-              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
-            ></div>
+          <div class="min-w-[85%] md:min-w-[420px] h-[340px] rounded-2xl overflow-hidden snap-center relative group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-300">
+            <img src="assets/q5.jpeg" width="420" height="340" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" alt="Quarto para hospedagem de equipes de empresas na Lapa" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-5">
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-lapa-gold mb-1"><i class="fa-solid fa-bed"></i> Quartos</span>
+              <p class="text-white font-heading font-semibold leading-snug">Estrutura para acomodar sua equipe</p>
+            </div>
           </div>
-
-          <div
-            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
-          >
-            <img
-              src="assets/q6.jpeg"
-              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-              alt="Quarto Coletivo"
-            />
-            <div
-              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
-            ></div>
+          <div class="min-w-[85%] md:min-w-[420px] h-[340px] rounded-2xl overflow-hidden snap-center relative group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-300">
+            <img src="assets/q6.jpeg" width="420" height="340" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" alt="Dormitório do Lapa Hostel Empresas para grandes equipes" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-5">
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-lapa-gold mb-1"><i class="fa-solid fa-bed"></i> Quartos</span>
+              <p class="text-white font-heading font-semibold leading-snug">Ambiente tranquilo para uma boa noite</p>
+            </div>
           </div>
-
-          <div
-            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
-          >
-            <img
-              src="assets/q7.jpeg"
-              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-              alt="Quarto Coletivo"
-            />
-            <div
-              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
-            ></div>
+          <div class="min-w-[85%] md:min-w-[420px] h-[340px] rounded-2xl overflow-hidden snap-center relative group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-300">
+            <img src="assets/q7.jpeg" width="420" height="340" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" alt="Quarto equipado para funcionários hospedados na Lapa-PR" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-5">
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-lapa-gold mb-1"><i class="fa-solid fa-bed"></i> Quartos</span>
+              <p class="text-white font-heading font-semibold leading-snug">Conforto para funcionários hospedados</p>
+            </div>
           </div>
-
-          <div
-            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
-          >
-            <img
-              src="assets/q8.jpeg"
-              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-              alt="Quarto Coletivo"
-            />
-            <div
-              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
-            ></div>
+          <div class="min-w-[85%] md:min-w-[420px] h-[340px] rounded-2xl overflow-hidden snap-center relative group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-300">
+            <img src="assets/q8.jpeg" width="420" height="340" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" alt="Acomodação para equipes corporativas no Lapa Hostel Empresas" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-5">
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-lapa-gold mb-1"><i class="fa-solid fa-bed"></i> Quartos</span>
+              <p class="text-white font-heading font-semibold leading-snug">Espaço organizado para o descanso</p>
+            </div>
           </div>
-
-          <div
-            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
-          >
-            <img
-              src="assets/q9.jpeg"
-              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-              alt="Quarto Coletivo"
-            />
-            <div
-              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
-            ></div>
+          <div class="min-w-[85%] md:min-w-[420px] h-[340px] rounded-2xl overflow-hidden snap-center relative group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-300">
+            <img src="assets/q9.jpeg" width="420" height="340" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" alt="Quarto para hospedagem de times na Lapa-PR" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-5">
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-lapa-gold mb-1"><i class="fa-solid fa-bed"></i> Quartos</span>
+              <p class="text-white font-heading font-semibold leading-snug">Quartos práticos para longas estadias</p>
+            </div>
           </div>
-
-          <div
-            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
-          >
-            <img
-              src="assets/q10.jpeg"
-              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-              alt="Quarto Coletivo"
-            />
-            <div
-              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
-            ></div>
+          <div class="min-w-[85%] md:min-w-[420px] h-[340px] rounded-2xl overflow-hidden snap-center relative group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-300">
+            <img src="assets/q10.jpeg" width="420" height="340" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" alt="Quarto do hostel para empresas no centro da Lapa" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-5">
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-lapa-gold mb-1"><i class="fa-solid fa-bed"></i> Quartos</span>
+              <p class="text-white font-heading font-semibold leading-snug">Acomodação sob medida para empresas</p>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
     <!-- s3  -->
-    <section id="galeria" class="py-4 bg-white">
+    <section id="banheiros" class="py-10 bg-white">
       <div class="container mx-auto px-6">
-        <div class="flex justify-between items-end mb-4">
-          <div>
-            <h2 class="font-heading text-3xl font-bold text-lapa-blue mb-2">
+        <div class="flex justify-between items-end mb-6 gap-4">
+          <div class="max-w-lg">
+            <span
+              class="text-lapa-gold font-bold uppercase tracking-wider text-xs"
+              >Higiene &amp; conforto</span
+            >
+            <h2 class="font-heading text-3xl font-bold text-lapa-blue mt-1 mb-2">
               Banheiros
             </h2>
+            <p class="text-slate-600 text-sm">
+              Instalações limpas e completas para o dia a dia de toda a equipe.
+            </p>
           </div>
           <div class="flex gap-2">
             <button
@@ -546,58 +776,226 @@
           id="gallery-container-3"
           class="flex gap-6 overflow-x-auto no-scrollbar snap-x snap-mandatory pb-8"
         >
-          <!-- Item 1 -->
-          <div
-            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
+          <div class="min-w-[85%] md:min-w-[420px] h-[340px] rounded-2xl overflow-hidden snap-center relative group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-300">
+            <img src="assets/b1.jpeg" width="420" height="340" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" alt="Banheiro compartilhado do Lapa Hostel Empresas na Lapa-PR" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-5">
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-lapa-gold mb-1"><i class="fa-solid fa-shower"></i> Banheiros</span>
+              <p class="text-white font-heading font-semibold leading-snug">Higiene e conforto para todos</p>
+            </div>
+          </div>
+          <div class="min-w-[85%] md:min-w-[420px] h-[340px] rounded-2xl overflow-hidden snap-center relative group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-300">
+            <img src="assets/b2.jpeg" width="420" height="340" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" alt="Banheiro do hostel corporativo para equipes na Lapa" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-5">
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-lapa-gold mb-1"><i class="fa-solid fa-shower"></i> Banheiros</span>
+              <p class="text-white font-heading font-semibold leading-snug">Banheiros limpos e bem cuidados</p>
+            </div>
+          </div>
+          <div class="min-w-[85%] md:min-w-[420px] h-[340px] rounded-2xl overflow-hidden snap-center relative group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-300">
+            <img src="assets/b3.jpeg" width="420" height="340" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" alt="Instalações sanitárias do Lapa Hostel Empresas" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-5">
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-lapa-gold mb-1"><i class="fa-solid fa-shower"></i> Banheiros</span>
+              <p class="text-white font-heading font-semibold leading-snug">Estrutura completa no dia a dia</p>
+            </div>
+          </div>
+          <div class="min-w-[85%] md:min-w-[420px] h-[340px] rounded-2xl overflow-hidden snap-center relative group cursor-pointer shadow-md hover:shadow-2xl transition-shadow duration-300">
+            <img src="assets/b4.jpeg" width="420" height="340" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out" alt="Banheiro limpo e equipado para hóspedes corporativos na Lapa-PR" />
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+            <div class="absolute bottom-0 left-0 p-5">
+              <span class="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-lapa-gold mb-1"><i class="fa-solid fa-shower"></i> Banheiros</span>
+              <p class="text-white font-heading font-semibold leading-snug">Praticidade para a rotina da equipe</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIFERENCIAIS + FAQ (conteúdo/SEO + prova de valor) -->
+    <section id="diferenciais" class="pt-20 pb-10 bg-lapa-light">
+      <div class="container mx-auto px-6">
+        <div class="max-w-2xl mb-12">
+          <span
+            class="text-lapa-gold font-bold uppercase tracking-wider text-sm"
+            >Estrutura corporativa</span
           >
-            <img
-              src="assets/b1.jpeg"
-              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-              alt="Quarto Coletivo"
-            />
+          <h2
+            class="font-heading text-3xl md:text-4xl font-bold text-lapa-blue mt-2 mb-4"
+          >
+            Por que empresas escolhem a Lapa Hostel
+          </h2>
+          <p class="text-slate-600 leading-relaxed">
+            Somos especializados em hospedagem corporativa na Lapa-PR:
+            recebemos grandes equipes com estrutura completa, contratos que
+            cabem no seu projeto e atendimento rápido para a sua empresa.
+          </p>
+        </div>
+
+        <!-- Cards de diferenciais -->
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
             <div
-              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
-            ></div>
+              class="w-12 h-12 rounded-xl bg-lapa-gold/10 flex items-center justify-center mb-4"
+            >
+              <i class="fa-solid fa-users text-lapa-gold text-xl"></i>
+            </div>
+            <h3 class="font-heading font-bold text-lapa-blue mb-2">
+              Estrutura para grandes equipes
+            </h3>
+            <p class="text-sm text-slate-600">
+              Quartos e áreas comuns preparados para acomodar times de
+              trabalho com conforto.
+            </p>
+          </div>
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+            <div
+              class="w-12 h-12 rounded-xl bg-lapa-gold/10 flex items-center justify-center mb-4"
+            >
+              <i class="fa-solid fa-file-contract text-lapa-gold text-xl"></i>
+            </div>
+            <h3 class="font-heading font-bold text-lapa-blue mb-2">
+              Contratos flexíveis
+            </h3>
+            <p class="text-sm text-slate-600">
+              Diárias, quinzenais, mensais e anuais — ajustados à duração do
+              seu projeto.
+            </p>
+          </div>
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+            <div
+              class="w-12 h-12 rounded-xl bg-lapa-gold/10 flex items-center justify-center mb-4"
+            >
+              <i class="fa-solid fa-location-dot text-lapa-gold text-xl"></i>
+            </div>
+            <h3 class="font-heading font-bold text-lapa-blue mb-2">
+              Localização estratégica
+            </h3>
+            <p class="text-sm text-slate-600">
+              No centro histórico da Lapa, com acesso rápido aos polos
+              industriais da região.
+            </p>
+          </div>
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+            <div
+              class="w-12 h-12 rounded-xl bg-lapa-gold/10 flex items-center justify-center mb-4"
+            >
+              <i class="fa-solid fa-bolt text-lapa-gold text-xl"></i>
+            </div>
+            <h3 class="font-heading font-bold text-lapa-blue mb-2">
+              Atendimento rápido
+            </h3>
+            <p class="text-sm text-slate-600">
+              Fale pelo WhatsApp ou com a Joelise, nossa agente inteligente,
+              e receba valores na hora.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FORMULÁRIO QUALIFICADOR -> WHATSAPP -->
+    <section id="proposta" class="pt-8 pb-20 bg-lapa-light">
+      <div class="container mx-auto px-6">
+        <div
+          class="max-w-3xl mx-auto bg-white rounded-3xl shadow-xl border border-slate-100 overflow-hidden md:grid md:grid-cols-5"
+        >
+          <!-- Coluna texto -->
+          <div class="bg-lapa-blue text-white p-8 md:col-span-2 flex flex-col justify-center">
+            <i class="fa-brands fa-whatsapp text-lapa-gold text-4xl mb-4"></i>
+            <h2 class="font-heading text-2xl font-bold mb-3 leading-tight">
+              Receba uma proposta para sua equipe em minutos
+            </h2>
+            <p class="text-slate-300 text-sm mb-6">
+              Preencha 2 campos e fale direto no WhatsApp com a nossa equipe.
+            </p>
+            <ul class="space-y-2 text-sm text-slate-300">
+              <li><i class="fa-solid fa-check text-lapa-gold mr-2"></i>Sem compromisso</li>
+              <li><i class="fa-solid fa-check text-lapa-gold mr-2"></i>Resposta rápida</li>
+              <li><i class="fa-solid fa-check text-lapa-gold mr-2"></i>Atendimento humano + IA</li>
+            </ul>
           </div>
 
-          <!-- Item 2 -->
-          <div
-            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
-          >
-            <img
-              src="assets/b2.jpeg"
-              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-              alt="Quarto Coletivo"
-            />
-            <div
-              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
-            ></div>
-          </div>
-
-          <div
-            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
-          >
-            <img
-              src="assets/b3.jpeg"
-              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-              alt="Quarto Coletivo"
-            />
-            <div
-              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
-            ></div>
-          </div>
-
-          <div
-            class="min-w-[85%] md:min-w-[400px] h-[300px] rounded-xl overflow-hidden snap-center relative group cursor-pointer"
-          >
-            <img
-              src="assets/b4.jpeg"
-              class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
-              alt="Quarto Coletivo"
-            />
-            <div
-              class="absolute bottom-0 left-0 w-full bg-gradient-to-t from-black/80 to-transparent p-6"
-            ></div>
+          <!-- Coluna formulário -->
+          <div class="p-8 md:col-span-3">
+            <form onsubmit="enviarWhatsApp(event)" class="space-y-4">
+              <div>
+                <label for="f-nome" class="block text-sm font-semibold text-lapa-blue mb-1"
+                  >Nome <span class="text-lapa-gold">*</span></label
+                >
+                <input
+                  id="f-nome"
+                  name="nome"
+                  type="text"
+                  required
+                  placeholder="Seu nome"
+                  class="w-full border border-slate-200 rounded-lg px-4 py-3 text-slate-700 focus:outline-none focus:border-lapa-gold focus:ring-1 focus:ring-lapa-gold"
+                />
+              </div>
+              <div>
+                <label for="f-equipe" class="block text-sm font-semibold text-lapa-blue mb-1"
+                  >Tamanho da equipe <span class="text-lapa-gold">*</span></label
+                >
+                <select
+                  id="f-equipe"
+                  name="equipe"
+                  required
+                  class="w-full border border-slate-200 rounded-lg px-4 py-3 text-slate-700 bg-white focus:outline-none focus:border-lapa-gold focus:ring-1 focus:ring-lapa-gold"
+                >
+                  <option value="" disabled selected>Selecione</option>
+                  <option value="1 a 5 pessoas">1 a 5 pessoas</option>
+                  <option value="6 a 15 pessoas">6 a 15 pessoas</option>
+                  <option value="16 a 30 pessoas">16 a 30 pessoas</option>
+                  <option value="Mais de 30 pessoas">Mais de 30 pessoas</option>
+                </select>
+              </div>
+              <div>
+                <label for="f-periodo" class="block text-sm font-semibold text-lapa-blue mb-1"
+                  >Período</label
+                >
+                <select
+                  id="f-periodo"
+                  name="periodo"
+                  class="w-full border border-slate-200 rounded-lg px-4 py-3 text-slate-700 bg-white focus:outline-none focus:border-lapa-gold focus:ring-1 focus:ring-lapa-gold"
+                >
+                  <option value="">A definir</option>
+                  <option value="Diária">Diária</option>
+                  <option value="Quinzenal">Quinzenal</option>
+                  <option value="Mensal">Mensal</option>
+                  <option value="Anual">Anual</option>
+                </select>
+              </div>
+              <div>
+                <label for="f-duvida" class="block text-sm font-semibold text-lapa-blue mb-1"
+                  >Dúvida principal</label
+                >
+                <textarea
+                  id="f-duvida"
+                  name="duvida"
+                  rows="2"
+                  placeholder="Ex.: datas, valores, contrato..."
+                  class="w-full border border-slate-200 rounded-lg px-4 py-3 text-slate-700 focus:outline-none focus:border-lapa-gold focus:ring-1 focus:ring-lapa-gold"
+                ></textarea>
+              </div>
+              <button
+                type="submit"
+                class="w-full bg-lapa-gold hover:bg-amber-700 text-white font-bold py-4 px-6 rounded-lg transition-all shadow-lg flex items-center justify-center gap-3 text-lg"
+              >
+                <i class="fa-brands fa-whatsapp text-xl"></i>
+                Falar no WhatsApp agora
+              </button>
+              <p class="text-center text-sm text-slate-500">
+                Prefere tirar dúvida na hora?
+                <button
+                  type="button"
+                  onclick="toggleChat()"
+                  class="text-lapa-gold font-semibold hover:underline"
+                >
+                  Fale com a Joelise &rarr;
+                </button>
+              </p>
+            </form>
           </div>
         </div>
       </div>
@@ -634,7 +1032,7 @@
                 <i class="fa-solid fa-map-pin text-lapa-gold"></i>
               </div>
               <div>
-                <h4 class="font-bold">Endereço</h4>
+                <h3 class="font-bold">Endereço</h3>
                 <p class="text-sm text-slate-400">
                   R. Dr. Eduardo Santos Lima, 555 - Centro, Lapa - PR, 83750-000
                 </p>
@@ -647,7 +1045,7 @@
                 <i class="fa-solid fa-file-contract text-lapa-gold"></i>
               </div>
               <div>
-                <h4 class="font-bold">Contratos Flexíveis</h4>
+                <h3 class="font-bold">Contratos Flexíveis</h3>
                 <p class="text-sm text-slate-400">
                   Diárias, quinzenais, mensais e anuais.
                 </p>
@@ -685,6 +1083,157 @@
       </div>
     </section>
 
+    <!-- FAQ (após a Localização Estratégica) -->
+    <section id="faq" class="py-20 bg-lapa-light">
+      <div class="container mx-auto px-6">
+        <div class="max-w-3xl mx-auto">
+          <div class="text-center mb-8">
+            <span
+              class="text-lapa-gold font-bold uppercase tracking-wider text-xs"
+              >Tire suas dúvidas</span
+            >
+            <h2
+              class="font-heading text-3xl font-bold text-lapa-blue mt-1"
+            >
+              Perguntas frequentes
+            </h2>
+          </div>
+          <div class="space-y-4">
+            <details
+              class="group bg-white rounded-xl border border-slate-100 p-5 shadow-sm"
+            >
+              <summary
+                class="flex justify-between items-center cursor-pointer font-semibold text-lapa-blue list-none"
+              >
+                Vocês são um hotel na Lapa-PR?
+                <i
+                  class="fa-solid fa-plus text-lapa-gold group-open:rotate-45 transition-transform"
+                ></i>
+              </summary>
+              <p class="text-sm text-slate-600 mt-3">
+                Somos um hostel e hospedagem na Lapa, Paraná. Para empresas,
+                equipes e estadias funcionamos como uma alternativa ao hotel, com
+                quartos, áreas comuns e contratos flexíveis (da diária ao anual).
+              </p>
+            </details>
+            <details
+              class="group bg-white rounded-xl border border-slate-100 p-5 shadow-sm"
+            >
+              <summary
+                class="flex justify-between items-center cursor-pointer font-semibold text-lapa-blue list-none"
+              >
+                Qual a diferença entre o hostel e um hotel na Lapa?
+                <i
+                  class="fa-solid fa-plus text-lapa-gold group-open:rotate-45 transition-transform"
+                ></i>
+              </summary>
+              <p class="text-sm text-slate-600 mt-3">
+                Como hostel, oferecemos quartos e áreas comuns compartilhadas com
+                ótimo custo-benefício e contratos flexíveis por diária, quinzena,
+                mês ou ano — ideal para equipes e estadias mais longas, sem a
+                rigidez de tarifas de um hotel.
+              </p>
+            </details>
+            <details
+              class="group bg-white rounded-xl border border-slate-100 p-5 shadow-sm"
+            >
+              <summary
+                class="flex justify-between items-center cursor-pointer font-semibold text-lapa-blue list-none"
+              >
+                Onde ficar na Lapa-PR? Aceitam hóspedes individuais?
+                <i
+                  class="fa-solid fa-plus text-lapa-gold group-open:rotate-45 transition-transform"
+                ></i>
+              </summary>
+              <p class="text-sm text-slate-600 mt-3">
+                Sim. Além de empresas e equipes, recebemos também hóspedes
+                individuais que buscam onde ficar na Lapa. Ficamos no centro
+                histórico, com fácil acesso a serviços e aos polos industriais da
+                região.
+              </p>
+            </details>
+            <details
+              class="group bg-white rounded-xl border border-slate-100 p-5 shadow-sm"
+            >
+              <summary
+                class="flex justify-between items-center cursor-pointer font-semibold text-lapa-blue list-none"
+              >
+                Vocês atendem empresas com contrato e nota fiscal?
+                <i
+                  class="fa-solid fa-plus text-lapa-gold group-open:rotate-45 transition-transform"
+                ></i>
+              </summary>
+              <p class="text-sm text-slate-600 mt-3">
+                Sim. Somos especializados em público corporativo e trabalhamos
+                com contratos flexíveis para empresas, de diárias a contratos
+                anuais.
+              </p>
+            </details>
+            <details
+              class="group bg-white rounded-xl border border-slate-100 p-5 shadow-sm"
+            >
+              <summary
+                class="flex justify-between items-center cursor-pointer font-semibold text-lapa-blue list-none"
+              >
+                Qual a capacidade para equipes grandes?
+                <i
+                  class="fa-solid fa-plus text-lapa-gold group-open:rotate-45 transition-transform"
+                ></i>
+              </summary>
+              <p class="text-sm text-slate-600 mt-3">
+                Temos estrutura para receber grandes equipes, com quartos e
+                áreas comuns preparados para acomodar times de trabalho na
+                Lapa-PR.
+              </p>
+            </details>
+            <details
+              class="group bg-white rounded-xl border border-slate-100 p-5 shadow-sm"
+            >
+              <summary
+                class="flex justify-between items-center cursor-pointer font-semibold text-lapa-blue list-none"
+              >
+                Como funcionam os contratos mensais?
+                <i
+                  class="fa-solid fa-plus text-lapa-gold group-open:rotate-45 transition-transform"
+                ></i>
+              </summary>
+              <p class="text-sm text-slate-600 mt-3">
+                Oferecemos contratos por diária, quinzena, mês ou ano,
+                ajustados à duração do projeto da sua equipe.
+              </p>
+            </details>
+            <details
+              class="group bg-white rounded-xl border border-slate-100 p-5 shadow-sm"
+            >
+              <summary
+                class="flex justify-between items-center cursor-pointer font-semibold text-lapa-blue list-none"
+              >
+                A localização é próxima dos polos industriais?
+                <i
+                  class="fa-solid fa-plus text-lapa-gold group-open:rotate-45 transition-transform"
+                ></i>
+              </summary>
+              <p class="text-sm text-slate-600 mt-3">
+                Sim. Ficamos no centro histórico da Lapa, com acesso rápido aos
+                polos industriais da região e a serviços essenciais.
+              </p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STICKY MOBILE CTA (WhatsApp) — complementa a bolha do chat (à direita) -->
+    <a
+      href="#proposta"
+      aria-label="Solicitar proposta pelo WhatsApp"
+      onclick="if(window.gtag)gtag('event','contact',{method:'whatsapp',location:'sticky_mobile'});if(window.adsConversion)window.adsConversion();"
+      class="md:hidden fixed bottom-4 left-4 z-40 bg-lapa-gold hover:bg-amber-700 text-white font-bold py-3 px-5 rounded-full shadow-2xl flex items-center gap-2"
+    >
+      <i class="fa-brands fa-whatsapp text-xl"></i>
+      Proposta rápida
+    </a>
+
     <!-- FOOTER -->
     <footer class="bg-slate-900 text-slate-500 py-12 border-t border-white/5">
       <div class="container mx-auto px-6 text-center md:text-left">
@@ -697,21 +1246,31 @@
             </h3>
             <p class="text-sm">Soluções em hospedagem corporativa.</p>
           </div>
-          <div class="flex gap-6">
+          <div class="flex gap-6 items-center">
             <a
               href="https://www.instagram.com/lapahostel/"
-              class="hover:text-lapa-gold transition-colors"
+              target="_blank"
+              rel="noopener"
+              aria-label="Instagram do Lapa Hostel"
+              class="hover:text-lapa-gold transition-colors flex items-center gap-2"
               ><i class="fa-brands fa-instagram text-xl"></i
-            ></a>
+              ><span class="text-sm">Instagram</span></a
+            >
             <a
-              href="https://w.app/lapahostelempresas"
-              class="hover:text-lapa-gold transition-colors"
+              href="https://wa.me/5541987933114"
+              target="_blank"
+              rel="noopener"
+              aria-label="Falar no WhatsApp do Lapa Hostel Empresas"
+              onclick="if(window.gtag)gtag('event','contact',{method:'whatsapp',location:'footer'});if(window.adsConversion)window.adsConversion();"
+              class="hover:text-lapa-gold transition-colors flex items-center gap-2"
               ><i class="fa-brands fa-whatsapp text-xl"></i
-            ></a>
+              ><span class="text-sm">WhatsApp</span></a
+            >
           </div>
         </div>
         <div class="mt-8 pt-8 border-t border-white/5 text-center text-xs">
-          &copy; 2024 Lapa Hostel. Todos os direitos reservados.
+          &copy; <span id="ano">2026</span> Lapa Hostel. Todos os direitos
+          reservados.
         </div>
       </div>
     </footer>
@@ -728,8 +1287,43 @@
 
     <!-- SCRIPTS -->
     <script>
+      // Ano dinâmico no rodapé
+      (function () {
+        var ano = document.getElementById("ano");
+        if (ano) ano.textContent = new Date().getFullYear();
+      })();
+
+      // Envio do formulário qualificador -> WhatsApp
+      function enviarWhatsApp(e) {
+        e.preventDefault();
+        var f = e.target;
+        var msg =
+          "Olá! Sou " +
+          f.nome.value +
+          ". Tamanho da equipe: " +
+          f.equipe.value +
+          ". Período: " +
+          (f.periodo.value || "a definir") +
+          ". Dúvida: " +
+          (f.duvida.value || "-");
+        if (window.gtag)
+          gtag("event", "generate_lead", {
+            method: "whatsapp_form",
+            team_size: f.equipe.value,
+          });
+        if (window.adsConversion) window.adsConversion();
+        var numero = "5541987933114";
+        window.open(
+          "https://wa.me/" + numero + "?text=" + encodeURIComponent(msg),
+          "_blank"
+        );
+      }
+
       // Modified Logic to open external widget with state fix
       function toggleChat() {
+        if (window.gtag)
+          gtag("event", "generate_lead", { method: "ai_chat_joelise" });
+        if (window.adsConversion) window.adsConversion();
         if (window.chatWidget) {
           // Estratégia de Reset: Força o fechamento (atualizando o estado interno se estiver "preso")
           // e reabre imediatamente. Isso resolve o problema do "clique duplo" causado por desincronia
